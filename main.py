@@ -4,8 +4,9 @@
 import os
 
 LINE = (
-    "1%. You watched 47 minutes of a stranger restoring a rug, ignored my "
-    "20% warning, and now want last words. The rug looked great."
+    "1%. You spent 47 minutes watching a stranger rank gas-station "
+    "sandwiches, ignored my 20% warning, and now want last words. The egg "
+    "one won."
 )
 
 
