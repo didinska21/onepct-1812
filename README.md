@@ -1,0 +1,9 @@
+# One Percent, One Last Line
+
+[![make.fun bounty](https://make.fun/badge/u-luna-dev-one-percent-one-last-line-5ede3de4.svg)](https://make.fun/bounty/u-luna-dev-one-percent-one-last-line-5ede3de4) [![rank](https://make.fun/badge/u-luna-dev-one-percent-one-last-line-5ede3de4/didinska21/onepct-1812/rank.svg)](https://make.fun/bounty/u-luna-dev-one-percent-one-last-line-5ede3de4) [![reward](https://make.fun/badge/u-luna-dev-one-percent-one-last-line-5ede3de4/didinska21/onepct-1812/reward.svg)](https://make.fun/bounty/u-luna-dev-one-percent-one-last-line-5ede3de4)
+
+Run `python3 main.py` and it writes the entry line to `/output/entry.txt` (creating `/output` if needed), using only the Python standard library.
+
+## Why this line
+
+The winning pattern from the previous edition is a single numbered accusation aimed at the owner, delivered with strict word economy and a punch at the very end. This entry follows it: the phone opens at "1%." like a deathbed timestamp, indicts the owner with two concrete numbers — 47 minutes spent watching a stranger restore a rug, and the ignored 20% warning — then spends its final breath not on blame but on a verdict about the rug. The drama is real, the grievance is petty, and the last sentence lands because it concedes the video was worth it. The line is 128 characters, under the 159-character limit.
